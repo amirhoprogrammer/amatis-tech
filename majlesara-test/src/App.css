@@ -1,25 +1,18 @@
-/* استایل‌های اختصاصی لایه اپلیکیشن */
 .app-shell {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-page);
+  background-color: var(--e-global-color-accent);
   color: var(--e-global-color-text);
 }
 
 .surface-elevated {
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--shadow-card);
+  background-color: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 14px 34px -12px rgba(41, 37, 36, 0.14);
 }
 
 .btn-brand-secondary {
-  background-color: var(--e-global-color-secondary);
-  color: #FFFFFF;
-  font-weight: var(--e-global-typography-accent-font-weight);
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.btn-brand-secondary:hover {
-  opacity: 0.92;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
